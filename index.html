@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DripIQ – Privacy Policy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <style>
+    :root{--bg:#050d1a;--surface:#0b1829;--border:#1a3a5c;--water:#00b4d8;--water-light:#90e0ef;--save:#06d6a0;--danger:#ef476f;--text:#caf0f8;--muted:#5a8a9f;--gold:#ffd166;}
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{font-family:'Syne',sans-serif;background:var(--bg);color:var(--text);padding-bottom:80px;}
+
+    .hero{background:linear-gradient(135deg,#071828,#0d2b4a);border-bottom:1px solid var(--border);padding:52px 40px 40px;position:relative;overflow:hidden;}
+    .hero::before{content:'';position:absolute;top:-80px;right:-80px;width:320px;height:320px;background:radial-gradient(circle,rgba(0,180,216,.1) 0%,transparent 70%);border-radius:50%;}
+    .hero::after{content:'';position:absolute;bottom:-60px;left:-60px;width:200px;height:200px;background:radial-gradient(circle,rgba(6,214,160,.07) 0%,transparent 70%);border-radius:50%;}
+    .logo{display:flex;align-items:center;gap:12px;margin-bottom:28px;position:relative;z-index:1;}
+    .logo-drop{font-size:30px;animation:float 3s ease-in-out infinite;}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+    .logo-name{font-size:26px;font-weight:800;background:linear-gradient(90deg,var(--water-light),var(--water));-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+    .version-tag{background:rgba(0,180,216,.15);border:1px solid rgba(0,180,216,.3);color:var(--water);font-family:'DM Mono',monospace;font-size:11px;padding:3px 10px;border-radius:20px;}
+    h1{font-size:40px;font-weight:800;letter-spacing:-1.5px;margin-bottom:10px;position:relative;z-index:1;line-height:1.1;}
+    .hero-sub{font-size:15px;color:var(--muted);position:relative;z-index:1;margin-bottom:8px;}
+    .hero-date{font-family:'DM Mono',monospace;font-size:12px;color:var(--muted);position:relative;z-index:1;}
+
+    .wrap{max-width:780px;margin:0 auto;padding:52px 40px 0;}
+
+    .summary-box{background:linear-gradient(135deg,rgba(6,214,160,.08),rgba(0,180,216,.05));border:1px solid rgba(6,214,160,.2);border-radius:18px;padding:28px 32px;margin-bottom:52px;}
+    .summary-tag{font-size:10px;text-transform:uppercase;letter-spacing:2px;color:var(--save);font-weight:700;margin-bottom:12px;}
+    .summary-box h2{font-size:20px;font-weight:800;margin-bottom:16px;}
+    .summary-list{display:flex;flex-direction:column;gap:10px;}
+    .summary-item{display:flex;align-items:flex-start;gap:12px;font-size:14px;line-height:1.6;}
+    .summary-item::before{content:'✓';color:var(--save);font-weight:800;flex-shrink:0;margin-top:1px;}
+
+    section{margin-bottom:44px;}
+    h2{font-size:21px;font-weight:800;color:var(--water-light);padding-bottom:12px;border-bottom:1px solid var(--border);margin-bottom:16px;}
+    p{font-size:14px;line-height:1.85;color:var(--text);margin-bottom:14px;}
+    p:last-child{margin-bottom:0;}
+    ul{padding-left:0;list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:14px;}
+    li{font-size:14px;line-height:1.7;color:var(--text);padding-left:18px;position:relative;}
+    li::before{content:'–';position:absolute;left:0;color:var(--muted);}
+    strong{color:var(--water-light);}
+    code{font-family:'DM Mono',monospace;font-size:12px;background:rgba(0,180,216,.1);border:1px solid rgba(0,180,216,.2);padding:1px 6px;border-radius:4px;color:var(--water-light);}
+
+    .info-box{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px 22px;margin:16px 0;}
+    .info-box p{margin:0;font-size:14px;}
+
+    .perm-table{width:100%;border-collapse:collapse;margin:14px 0;}
+    .perm-table th{text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);padding:8px 12px;border-bottom:1px solid var(--border);}
+    .perm-table td{font-size:13px;padding:10px 12px;border-bottom:1px solid rgba(26,58,92,.5);vertical-align:top;line-height:1.6;}
+    .perm-table td:first-child{font-family:'DM Mono',monospace;font-size:12px;color:var(--water-light);white-space:nowrap;width:140px;}
+    .perm-table tr:last-child td{border-bottom:none;}
+
+    .contact-card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:22px 26px;display:flex;align-items:flex-start;gap:16px;}
+    .contact-icon{font-size:30px;flex-shrink:0;}
+    .contact-body p{font-size:14px;margin-bottom:6px;line-height:1.6;}
+    .contact-body p:last-child{margin:0;}
+    .contact-body strong{display:block;font-size:15px;color:var(--water-light);margin-bottom:6px;}
+
+    .placeholder-tag{display:inline-block;background:rgba(255,209,102,.1);border:1px dashed rgba(255,209,102,.4);color:var(--gold);font-size:12px;padding:2px 10px;border-radius:6px;font-family:'DM Mono',monospace;}
+
+    footer{text-align:center;margin-top:52px;padding-top:24px;border-top:1px solid var(--border);font-size:12px;color:var(--muted);font-family:'DM Mono',monospace;line-height:1.8;}
+  </style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="logo">
+    <span class="logo-drop">💧</span>
+    <span class="logo-name">DripIQ</span>
+    <span class="version-tag">v2.0</span>
+  </div>
+  <h1>Privacy Policy</h1>
+  <p class="hero-sub">Simple, honest, and short — because you deserve to know exactly what we do with your data.</p>
+  <p class="hero-date">Last updated: February 2026 · Applies to DripIQ v2.0+</p>
+</div>
+
+<div class="wrap">
+
+  <div class="summary-box">
+    <div class="summary-tag">TL;DR — The whole policy in 5 lines</div>
+    <h2>Here's the short version 💧</h2>
+    <div class="summary-list">
+      <div class="summary-item">Everything you do in DripIQ stays on your device. We never see it.</div>
+      <div class="summary-item">We do not collect, sell, or share any personal information whatsoever.</div>
+      <div class="summary-item">We don't read your AI conversations — only that a prompt was sent.</div>
+      <div class="summary-item">Notifications are sent locally from your browser. Nothing is uploaded.</div>
+      <div class="summary-item">You can delete all your data instantly from the Stats tab at any time.</div>
+    </div>
+  </div>
+
+  <section>
+    <h2>1. Who We Are</h2>
+    <p>DripIQ is an independent Chrome browser extension built to help users understand the environmental water cost of using AI tools, and to encourage water-saving habits through gamification.</p>
+    <p>This Privacy Policy describes what data DripIQ accesses, how it is processed, and your rights as a user. It applies to DripIQ version 2.0 and all future versions unless a new policy is published.</p>
+  </section>
+
+  <section>
+    <h2>2. What Data DripIQ Accesses</h2>
+    <p>DripIQ processes the following data, <strong>entirely on your own device</strong>:</p>
+    <ul>
+      <li><strong>Prompt count:</strong> DripIQ detects when you submit a message on a supported AI platform by listening for button clicks, keyboard events, and form submissions on those pages. It records that a prompt was sent and which platform it was sent on. It does <strong>not</strong> read, store, or transmit any message content.</li>
+      <li><strong>Platform name:</strong> The name of the AI site (e.g. "ChatGPT", "Claude") is stored locally so the extension can display a per-platform usage breakdown.</li>
+      <li><strong>Game state:</strong> Your XP, level, streak, completed challenges, high score, and water totals are stored locally using Chrome's <code>chrome.storage.local</code> API.</li>
+      <li><strong>Daily history:</strong> A rolling 7-day log of daily prompt counts and water totals is stored locally to power the history chart and weekly report card.</li>
+    </ul>
+    <div class="info-box">
+      <p>💡 <strong>Important:</strong> DripIQ never reads the text of any AI conversation. It only detects that the send button was pressed — not what you wrote or what the AI responded.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>3. What Data We Do NOT Collect</h2>
+    <p>To be completely explicit, DripIQ does <strong>not</strong> collect, store remotely, or transmit:</p>
+    <ul>
+      <li>The content of any AI prompts, responses, or conversations</li>
+      <li>Your name, email address, or any personally identifiable information</li>
+      <li>Your browsing history outside of the supported AI platforms listed below</li>
+      <li>Your IP address, location, or device identifiers</li>
+      <li>Cookies, analytics, or any tracking identifiers</li>
+      <li>Financial or payment information of any kind</li>
+    </ul>
+    <p>There are no DripIQ servers, databases, analytics pipelines, or third-party services involved in the extension's operation. It works entirely offline.</p>
+  </section>
+
+  <section>
+    <h2>4. Supported AI Platforms</h2>
+    <p>DripIQ runs its prompt-detection script <strong>only</strong> on the following platforms:</p>
+    <ul>
+      <li>ChatGPT (chatgpt.com, chat.openai.com)</li>
+      <li>Claude (claude.ai)</li>
+      <li>Google Gemini (gemini.google.com)</li>
+      <li>Microsoft Copilot (copilot.microsoft.com)</li>
+      <li>Perplexity (perplexity.ai)</li>
+      <li>Poe (poe.com)</li>
+      <li>Character.AI (character.ai)</li>
+      <li>Mistral (mistral.ai, chat.mistral.ai)</li>
+      <li>Grok (x.ai, grok.x.ai)</li>
+    </ul>
+    <p>DripIQ does not activate, run scripts, or collect any data on any other websites. It has no access to your general browsing history.</p>
+  </section>
+
+  <section>
+    <h2>5. How Your Data is Stored</h2>
+    <p>All data generated by DripIQ is stored exclusively in your browser's local storage using Chrome's standard <code>chrome.storage.local</code> API. This means:</p>
+    <ul>
+      <li>Your data never leaves your device under any circumstances</li>
+      <li>It is not accessible to any website, server, or third party</li>
+      <li>It is only readable by the DripIQ extension itself</li>
+      <li>It is automatically and permanently removed if you uninstall the extension</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. Permissions Explained</h2>
+    <p>DripIQ requests the following Chrome permissions. Here is exactly why each is needed:</p>
+    <table class="perm-table">
+      <tr><th>Permission</th><th>Why it's needed</th></tr>
+      <tr><td>storage</td><td>To save your game state (XP, level, streak, history) locally on your device using Chrome's built-in storage API.</td></tr>
+      <tr><td>tabs</td><td>To detect when you navigate to a supported AI platform so the prompt counter can activate.</td></tr>
+      <tr><td>scripting</td><td>To inject the prompt-detection script into supported AI sites so button presses can be detected.</td></tr>
+      <tr><td>notifications</td><td>To send you local milestone alerts (e.g. "You've tracked 50 prompts!"). These notifications are generated locally — no data is sent to any server to trigger them.</td></tr>
+      <tr><td>host_permissions (AI sites only)</td><td>Grants the extension permission to run its detection script on the specific AI platforms listed above. Without this, prompt counting cannot function.</td></tr>
+    </table>
+    <p>No permissions are requested beyond what is strictly necessary for the extension to function as described.</p>
+  </section>
+
+  <section>
+    <h2>7. Notifications</h2>
+    <p>DripIQ may display Chrome browser notifications to alert you to milestones (e.g. tracking your first prompt, reaching 50 prompts, completing your first challenge). These notifications are:</p>
+    <ul>
+      <li>Generated entirely locally by the extension's background script</li>
+      <li>Not connected to any external notification service or server</li>
+      <li>Controlled by Chrome's standard notification permission settings</li>
+    </ul>
+    <p>You can disable notifications at any time via Chrome's settings (<strong>Settings → Privacy and security → Site Settings → Notifications</strong>) without affecting the rest of the extension.</p>
+  </section>
+
+  <section>
+    <h2>8. Your Rights & Data Control</h2>
+    <p>You have complete control over your DripIQ data:</p>
+    <ul>
+      <li><strong>View your data:</strong> Everything tracked is displayed directly inside the extension popup in real time.</li>
+      <li><strong>Delete your data:</strong> Open DripIQ → Stats tab → tap "Reset All Data." This permanently and immediately deletes all locally stored data.</li>
+      <li><strong>Uninstall to remove everything:</strong> Removing DripIQ from Chrome automatically deletes all associated local storage.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>9. Children's Privacy</h2>
+    <p>DripIQ does not require account creation or any form of personal data entry. Because all data is processed locally and nothing is transmitted, there is no risk of personal data collection from users of any age. DripIQ is intended for general audiences and contains no content inappropriate for minors.</p>
+  </section>
+
+  <section>
+    <h2>10. Changes to This Policy</h2>
+    <p>If this Privacy Policy is updated, the new version will be published at this URL and the "Last updated" date at the top will be revised. Significant changes will also be noted in the Chrome Web Store update notes for the extension.</p>
+    <p>Given DripIQ's deliberately minimal data footprint, we do not anticipate significant changes to this policy.</p>
+  </section>
+
+  <section>
+    <h2>11. Contact</h2>
+    <div class="contact-card">
+      <div class="contact-icon">✉️</div>
+      <div class="contact-body">
+        <strong>Questions or concerns?</strong>
+        <p>If you have any questions about this Privacy Policy or DripIQ's data practices, please reach out via email.</p>
+        <p><a href="mailto:dripiq.services@gmail.com" style="color:var(--water);font-family:'DM Mono',monospace;">dripiq.services@gmail.com</a></p>
+        
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>💧 DripIQ v2.0 · Privacy Policy · February 2026</p>
+    <p>Every drop of data — and water — matters.</p>
+    <p style="margin-top:8px;font-size:11px;">This policy covers the Chrome extension only. No website or other service is associated with DripIQ.</p>
+  </footer>
+
+</div>
+</body>
+</html>
